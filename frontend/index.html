@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>My E-Commerce Store</h1>
+      <a href="orders.html">My Orders</a>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#cart">Shopping Cart</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Products Section -->
+      <section id="products">
+        <h2>Our Products</h2>
+        <div id="product-list">
+          <p>Loading products...</p>
+        </div>
+      </section>
+
+      <!-- Shopping Cart Section -->
+      <section id="cart">
+        <h2>Shopping Cart</h2>
+
+        <div id="cart-items">
+          <p>Your cart is empty.</p>
+        </div>
+
+        <h3>Order Total: ₹<span id="order-total">0</span></h3>
+      </section>
+
+      <!-- Checkout Section -->
+      <section id="checkout">
+        <h2>Checkout</h2>
+
+        <form id="checkout-form">
+          <input
+            type="text"
+            id="customer-name"
+            placeholder="Enter your full name"
+            required
+          />
+
+          <input
+            type="email"
+            id="customer-email"
+            placeholder="Enter your email"
+            required
+          />
+
+          <textarea
+            id="customer-address"
+            placeholder="Enter your delivery address"
+            required
+          ></textarea>
+
+          <h3>Order Total: ₹<span id="checkout-total">0</span></h3>
+
+          <button type="submit">Place Order</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 My E-Commerce Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
